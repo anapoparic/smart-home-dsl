@@ -1,0 +1,526 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="metamodel" name="Metamodel">
+    <mxGraphModel dx="1063" dy="387" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2480" pageHeight="1080" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Home" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Home" vertex="1">
+          <mxGeometry height="64" width="300" x="795" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Home-0" parent="Home" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="name : String" vertex="1">
+          <mxGeometry height="24" width="300" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Room" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Room" vertex="1">
+          <mxGeometry height="64" width="200" x="125" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Room-0" parent="Room" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="name : String" vertex="1">
+          <mxGeometry height="24" width="200" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Device" parent="1" style="swimlane;html=0;fontStyle=3;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Device&#xa;{abstract}" vertex="1">
+          <mxGeometry height="76" width="240" x="515" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Device-0" parent="Device" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="name : String" vertex="1">
+          <mxGeometry height="24" width="240" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Rule" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Rule" vertex="1">
+          <mxGeometry height="64" width="240" x="1140" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Rule-0" parent="Rule" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="name : String" vertex="1">
+          <mxGeometry height="24" width="240" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Mode" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Mode" vertex="1">
+          <mxGeometry height="64" width="200" x="1565" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Mode-0" parent="Mode" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="name : String" vertex="1">
+          <mxGeometry height="24" width="200" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Sensor" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Sensor" vertex="1">
+          <mxGeometry height="136" width="240" x="380" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Sensor-0" parent="Sensor" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="minValue : Real [0..1]" vertex="1">
+          <mxGeometry height="24" width="240" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Sensor-1" parent="Sensor" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="maxValue : Real [0..1]" vertex="1">
+          <mxGeometry height="24" width="240" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="Sensor-2" parent="Sensor" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="unit : String [0..1]" vertex="1">
+          <mxGeometry height="24" width="240" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Sensor-3" parent="Sensor" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="values : String [0..*]" vertex="1">
+          <mxGeometry height="24" width="240" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Actuator" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Actuator" vertex="1">
+          <mxGeometry height="64" width="220" x="660" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Actuator-0" parent="Actuator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="states : String [2..*] {ordered}" vertex="1">
+          <mxGeometry height="24" width="220" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Action" parent="1" style="swimlane;html=0;fontStyle=3;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Action&#xa;{abstract}" vertex="1">
+          <mxGeometry height="60" width="220" x="980" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Condition" parent="1" style="swimlane;html=0;fontStyle=3;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Condition&#xa;{abstract}" vertex="1">
+          <mxGeometry height="60" width="220" x="1565" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="«enumeration»&#xa;Operator" vertex="1">
+          <mxGeometry height="196" width="200" x="-40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-0" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="&gt;" vertex="1">
+          <mxGeometry height="24" width="200" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="&lt;" vertex="1">
+          <mxGeometry height="24" width="200" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-2" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="&gt;=" vertex="1">
+          <mxGeometry height="24" width="200" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-3" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="&lt;=" vertex="1">
+          <mxGeometry height="24" width="200" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-4" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="==" vertex="1">
+          <mxGeometry height="24" width="200" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Operator-5" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="!=" vertex="1">
+          <mxGeometry height="24" width="200" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeKind" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="«enumeration»&#xa;TimeKind" vertex="1">
+          <mxGeometry height="100" width="200" x="210" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeKind-0" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="after" vertex="1">
+          <mxGeometry height="24" width="200" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeKind-1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="before" vertex="1">
+          <mxGeometry height="24" width="200" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="SetState" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="SetState" vertex="1">
+          <mxGeometry height="64" width="220" x="700" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="SetState-0" parent="SetState" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="state : String" vertex="1">
+          <mxGeometry height="24" width="220" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Wait" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Wait" vertex="1">
+          <mxGeometry height="64" width="220" x="980" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="Wait-0" parent="Wait" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="seconds : Integer" vertex="1">
+          <mxGeometry height="24" width="220" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Comparison" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="Comparison" vertex="1">
+          <mxGeometry height="88" width="210" x="1320" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="Comparison-0" parent="Comparison" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="operator : Operator" vertex="1">
+          <mxGeometry height="24" width="210" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Comparison-1" parent="Comparison" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="value : Value" vertex="1">
+          <mxGeometry height="24" width="210" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeCondition" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="TimeCondition" vertex="1">
+          <mxGeometry height="88" width="210" x="1570" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeCondition-0" parent="TimeCondition" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="kind : TimeKind" vertex="1">
+          <mxGeometry height="24" width="210" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeCondition-1" parent="TimeCondition" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;" value="time : Time" vertex="1">
+          <mxGeometry height="24" width="210" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="AndCondition" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="AndCondition" vertex="1">
+          <mxGeometry height="48" width="210" x="1820" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-Home-Room-1" edge="1" parent="1" source="Home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=0.00000;exitY=0.50000;exitDx=0;exitDy=0;entryX=0.50000;entryY=0.00000;entryDx=0;entryDy=0;" target="Room">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="72" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-1-l0" connectable="0" parent="comp-Home-Room-1" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.92612" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-1-l1" connectable="0" parent="comp-Home-Room-1" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="rooms" vertex="1">
+          <mxGeometry relative="1" x="0.88127" as="geometry">
+            <mxPoint x="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-1-l2" connectable="0" parent="comp-Home-Room-1" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.94723" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-Home-Device-2" edge="1" parent="1" source="Home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=0.28333;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=0.00000;entryDx=0;entryDy=0;" target="Device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="180" />
+              <mxPoint x="635" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-2-l0" connectable="0" parent="comp-Home-Device-2" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.86035" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-2-l1" connectable="0" parent="comp-Home-Device-2" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="devices" vertex="1">
+          <mxGeometry relative="1" x="0.77556" as="geometry">
+            <mxPoint x="32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-2-l2" connectable="0" parent="comp-Home-Device-2" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.90025" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-Home-Rule-3" edge="1" parent="1" source="Home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=0.71667;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=0.00000;entryDx=0;entryDy=0;" target="Rule">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="180" />
+              <mxPoint x="1260" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-3-l0" connectable="0" parent="comp-Home-Rule-3" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.86207" as="geometry">
+            <mxPoint x="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-3-l1" connectable="0" parent="comp-Home-Rule-3" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="rules" vertex="1">
+          <mxGeometry relative="1" x="0.77833" as="geometry">
+            <mxPoint x="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-3-l2" connectable="0" parent="comp-Home-Rule-3" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.90148" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-Home-Mode-4" edge="1" parent="1" source="Home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=1.00000;exitY=0.50000;exitDx=0;exitDy=0;entryX=0.50000;entryY=0.00000;entryDx=0;entryDy=0;" target="Mode">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1665" y="72" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-4-l0" connectable="0" parent="comp-Home-Mode-4" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.92612" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-4-l1" connectable="0" parent="comp-Home-Mode-4" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="modes" vertex="1">
+          <mxGeometry relative="1" x="0.88127" as="geometry">
+            <mxPoint x="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-4-l2" connectable="0" parent="comp-Home-Mode-4" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.94723" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-Rule-Action-5" edge="1" parent="1" source="Rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=0.08333;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.81818;entryY=0.00000;entryDx=0;entryDy=0;" target="Action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-5-l0" connectable="0" parent="comp-Rule-Action-5" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.64103" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-5-l1" connectable="0" parent="comp-Rule-Action-5" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="actions {ordered}" vertex="1">
+          <mxGeometry relative="1" x="0.42308" as="geometry">
+            <mxPoint x="-62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-5-l2" connectable="0" parent="comp-Rule-Action-5" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.74359" as="geometry">
+            <mxPoint x="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-Rule-Condition-6" edge="1" parent="1" source="Rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=0.87500;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=0.00000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1350" y="400" />
+              <mxPoint x="1675" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-6-l0" connectable="0" parent="comp-Rule-Condition-6" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.88358" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-6-l1" connectable="0" parent="comp-Rule-Condition-6" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="condition" vertex="1">
+          <mxGeometry relative="1" x="0.81289" as="geometry">
+            <mxPoint x="36" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-6-l2" connectable="0" parent="comp-Rule-Condition-6" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.91684" as="geometry">
+            <mxPoint x="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-AndCondition-Condition-7" edge="1" parent="1" source="AndCondition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;startArrow=diamondThin;startFill=1;startSize=16;endArrow=open;endSize=10;exitX=1.00000;exitY=0.50000;exitDx=0;exitDy=0;entryX=1.00000;entryY=0.50000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2070" y="784" />
+              <mxPoint x="2070" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-7-l0" connectable="0" parent="comp-AndCondition-Condition-7" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..1" vertex="1">
+          <mxGeometry relative="1" x="-0.91319" as="geometry">
+            <mxPoint x="14" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-7-l1" connectable="0" parent="comp-AndCondition-Condition-7" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="parts" vertex="1">
+          <mxGeometry relative="1" x="0.86644" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="comp-7-l2" connectable="0" parent="comp-AndCondition-Condition-7" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="2..*" vertex="1">
+          <mxGeometry relative="1" x="0.90651" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-Device-Room-8" edge="1" parent="1" source="Device" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.00000;exitY=0.52632;exitDx=0;exitDy=0;entryX=1.00000;entryY=0.62500;entryDx=0;entryDy=0;" target="Room">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ref-8-l0" connectable="0" parent="ref-Device-Room-8" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.76842" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-8-l1" connectable="0" parent="ref-Device-Room-8" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="room" vertex="1">
+          <mxGeometry relative="1" x="0.68421" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-8-l2" connectable="0" parent="ref-Device-Room-8" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.78947" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-Mode-Rule-9" edge="1" parent="1" source="Mode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.00000;exitY=0.62500;exitDx=0;exitDy=0;entryX=1.00000;entryY=0.62500;entryDx=0;entryDy=0;" target="Rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ref-9-l0" connectable="0" parent="ref-Mode-Rule-9" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.76216" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-9-l1" connectable="0" parent="ref-Mode-Rule-9" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="includes" vertex="1">
+          <mxGeometry relative="1" x="0.56757" as="geometry">
+            <mxPoint y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-9-l2" connectable="0" parent="ref-Mode-Rule-9" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.71892" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-Rule-Actuator-10" edge="1" parent="1" source="Rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.00000;exitY=0.62500;exitDx=0;exitDy=0;entryX=0.81818;entryY=0.00000;entryDx=0;entryDy=0;" target="Actuator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-10-l0" connectable="0" parent="ref-Rule-Actuator-10" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.90833" as="geometry">
+            <mxPoint y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-10-l1" connectable="0" parent="ref-Rule-Actuator-10" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="controls" vertex="1">
+          <mxGeometry relative="1" x="0.8125" as="geometry">
+            <mxPoint x="34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-10-l2" connectable="0" parent="ref-Rule-Actuator-10" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.91667" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-Rule-Sensor-11" edge="1" parent="1" source="Rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.50000;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.87500;entryY=1.00000;entryDx=0;entryDy=0;" target="Sensor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="1010" />
+              <mxPoint x="590" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-11-l0" connectable="0" parent="ref-Rule-Sensor-11" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.97486" as="geometry">
+            <mxPoint x="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-11-l1" connectable="0" parent="ref-Rule-Sensor-11" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="reads" vertex="1">
+          <mxGeometry relative="1" x="0.94857" as="geometry">
+            <mxPoint x="26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-11-l2" connectable="0" parent="ref-Rule-Sensor-11" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.97714" as="geometry">
+            <mxPoint x="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-Comparison-Sensor-12" edge="1" parent="1" source="Comparison" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.50000;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.66667;entryY=1.00000;entryDx=0;entryDy=0;" target="Sensor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1425" y="1050" />
+              <mxPoint x="540" y="1050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-12-l0" connectable="0" parent="ref-Comparison-Sensor-12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.97107" as="geometry">
+            <mxPoint x="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-12-l1" connectable="0" parent="ref-Comparison-Sensor-12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="sensor" vertex="1">
+          <mxGeometry relative="1" x="0.94083" as="geometry">
+            <mxPoint x="-30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-12-l2" connectable="0" parent="ref-Comparison-Sensor-12" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.9737" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-SetState-Actuator-13" edge="1" parent="1" source="SetState" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=open;endSize=10;exitX=0.31818;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Actuator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ref-13-l0" connectable="0" parent="ref-SetState-Actuator-13" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.81481" as="geometry">
+            <mxPoint x="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-13-l1" connectable="0" parent="ref-SetState-Actuator-13" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="actuator" vertex="1">
+          <mxGeometry relative="1" x="0.58333" as="geometry">
+            <mxPoint x="-34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ref-13-l2" connectable="0" parent="ref-SetState-Actuator-13" style="edgeLabel;html=0;align=center;verticalAlign=middle;resizable=0;labelBackgroundColor=none;fontSize=13;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.81481" as="geometry">
+            <mxPoint x="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh-Sensor-Device-14" edge="1" parent="1" source="Sensor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.66667;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="410" />
+              <mxPoint x="635" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh-Actuator-Device-15" edge="1" parent="1" source="Actuator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.31818;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="410" />
+              <mxPoint x="635" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh-SetState-Action-16" edge="1" parent="1" source="SetState" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.77273;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Action">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="680" />
+              <mxPoint x="1090" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh-Wait-Action-17" edge="1" parent="1" source="Wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inh-Comparison-Condition-18" edge="1" parent="1" source="Comparison" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1425" y="680" />
+              <mxPoint x="1675" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inh-TimeCondition-Condition-19" edge="1" parent="1" source="TimeCondition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inh-AndCondition-Condition-20" edge="1" parent="1" source="AndCondition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=block;endFill=0;endSize=14;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1925" y="680" />
+              <mxPoint x="1675" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Value" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="«dataType»&#xa;Value" vertex="1">
+          <mxGeometry height="60" width="200" x="-40" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="Time" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;" value="«dataType»&#xa;Time" vertex="1">
+          <mxGeometry height="60" width="200" x="210" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="n-value" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{broj, npr. 25 ili -3.5,&#xa;ili reč, npr. detected}" vertex="1">
+          <mxGeometry height="52" width="200" x="-40" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-value-Value-21" edge="1" parent="1" source="n-value" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Value">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-time" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{doba dana HH:MM,&#xa;od 00:00 do 23:59}" vertex="1">
+          <mxGeometry height="52" width="200" x="210" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-time-Time-22" edge="1" parent="1" source="n-time" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Time">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-home" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{ime uredjaja je jedinstveno u okviru Home;&#xa;sve reference pokazuju na objekte iste kuce}" vertex="1">
+          <mxGeometry height="52" width="335" x="262" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-home-Home-23" edge="1" parent="1" source="n-home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=1.00000;exitY=0.73077;exitDx=0;exitDy=0;entryX=0.11667;entryY=1.00000;entryDx=0;entryDy=0;" target="Home">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n-rule" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{senzori iz uslova moraju biti u reads;&#xa;aktuatori iz akcija moraju biti u controls}" vertex="1">
+          <mxGeometry height="52" width="325" x="1325" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-rule-Rule-24" edge="1" parent="1" source="n-rule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.07692;exitY=1.00000;exitDx=0;exitDy=0;entryX=0.87500;entryY=0.00000;entryDx=0;entryDy=0;" target="Rule">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-sensor" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{ako values nije prazno, senzor je tekstualni&#xa;i nema minValue, maxValue ni unit;&#xa;inače je brojcani;&#xa;ako su zadate obe granice,&#xa;minValue &lt; maxValue}" vertex="1">
+          <mxGeometry height="103" width="330" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-sensor-Sensor-25" edge="1" parent="1" source="n-sensor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=1.00000;exitY=0.48544;exitDx=0;exitDy=0;entryX=0.00000;entryY=0.29412;entryDx=0;entryDy=0;" target="Sensor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-actuator" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{prvo stanje u listi je&#xa;početno stanje}" vertex="1">
+          <mxGeometry height="52" width="230" x="800" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-actuator-Actuator-26" edge="1" parent="1" source="n-actuator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.17391;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.81818;entryY=1.00000;entryDx=0;entryDy=0;" target="Actuator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-condition" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{xor: pripada tacno jednom vlasniku,&#xa;Rule ili AndCondition}" vertex="1">
+          <mxGeometry height="52" width="260" x="1800" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-condition-Condition-27" edge="1" parent="1" source="n-condition" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.00000;exitY=0.48077;exitDx=0;exitDy=0;entryX=0.84091;entryY=0.00000;entryDx=0;entryDy=0;" target="Condition">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1750" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n-setstate" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{state je jedno od stanja&#xa;povezanog aktuatora (states)}" vertex="1">
+          <mxGeometry height="52" width="260" x="660" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-setstate-SetState-28" edge="1" parent="1" source="n-setstate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.57692;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="SetState">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-wait" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{seconds &gt; 0}" vertex="1">
+          <mxGeometry height="35" width="200" x="990" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-wait-Wait-29" edge="1" parent="1" source="n-wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;" target="Wait">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n-comparison" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;" value="{brojcani senzor: value je broj u opsegu senzora;&#xa;tekstualni senzor: value je iz njegove liste values,&#xa;a operator je samo == ili !=}" vertex="1">
+          <mxGeometry height="69" width="400" x="1460" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="note-n-comparison-Comparison-30" edge="1" parent="1" source="n-comparison" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.10000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.85714;entryY=1.00000;entryDx=0;entryDy=0;" target="Comparison">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
