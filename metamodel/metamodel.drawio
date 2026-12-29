@@ -143,34 +143,34 @@
         <mxCell id="Operator" value="«enumeration»&#10;Operator" vertex="1" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;">
           <mxGeometry x="-40" y="760" width="200" height="196" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-0" value="&gt;" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-0" value="GT (&gt;)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="44" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-1" value="&lt;" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-1" value="LT (&lt;)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="68" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-2" value="&gt;=" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-2" value="GE (&gt;=)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="92" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-3" value="&lt;=" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-3" value="LE (&lt;=)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="116" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-4" value="==" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-4" value="EQ (==)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="140" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="Operator-5" value="!=" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="Operator-5" value="NE (!=)" vertex="1" parent="Operator" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="164" width="200" height="24" as="geometry" />
         </mxCell>
         <mxCell id="TimeKind" value="«enumeration»&#10;TimeKind" vertex="1" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;">
           <mxGeometry x="210" y="760" width="200" height="124" as="geometry" />
         </mxCell>
-        <mxCell id="TimeKind-0" value="after" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="TimeKind-0" value="AFTER" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="44" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="TimeKind-1" value="before" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="TimeKind-1" value="BEFORE" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="68" width="200" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="TimeKind-2" value="between" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
+        <mxCell id="TimeKind-2" value="BETWEEN" vertex="1" parent="TimeKind" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=13;fontColor=#000000;">
           <mxGeometry y="92" width="200" height="24" as="geometry" />
         </mxCell>
         <mxCell id="Value" value="«dataType»&#10;Value" vertex="1" parent="1" style="swimlane;html=0;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;collapsible=0;marginBottom=8;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;fontColor=#000000;fontSize=14;">
@@ -653,8 +653,8 @@
         <mxCell id="note-n-time-Time-31" edge="1" parent="1" source="n-time" target="Time" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n-home" value="{imena uređaja, prostorija, pravila i režima su&#10;jedinstvena u okviru Home;&#10;sve reference pokazuju na objekte iste kuće}" vertex="1" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;">
-          <mxGeometry x="640" y="92" width="370" height="69" as="geometry" />
+        <mxCell id="n-home" value="{imena uređaja, prostorija, pravila i režima su&#10;jedinstvena u okviru Home i ispravni su identifikatori&#10;(slova, cifre, _; ne počinju cifrom);&#10;sve reference pokazuju na objekte iste kuće}" vertex="1" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;">
+          <mxGeometry x="640" y="82" width="370" height="86" as="geometry" />
         </mxCell>
         <mxCell id="note-n-home-Home-32" edge="1" parent="1" source="n-home" target="Home" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=1.00000;exitY=0.55072;exitDx=0;exitDy=0;entryX=0.10000;entryY=1.00000;entryDx=0;entryDy=0;">
           <mxGeometry relative="1" as="geometry">
@@ -721,8 +721,8 @@
         <mxCell id="note-n-wait-Wait-41" edge="1" parent="1" source="n-wait" target="Wait" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n-repeat" value="{count &gt; 0}" vertex="1" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;">
-          <mxGeometry x="1480" y="950" width="160" height="35" as="geometry" />
+        <mxCell id="n-repeat" value="{count &gt; 0;&#10;akcije unutar Repeat nisu Repeat}" vertex="1" parent="1" style="shape=note;size=12;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;fillColor=#fffde7;strokeColor=#999999;fontSize=13;fontColor=#000000;">
+          <mxGeometry x="1445" y="950" width="230" height="52" as="geometry" />
         </mxCell>
         <mxCell id="note-n-repeat-Repeat-42" edge="1" parent="1" source="n-repeat" target="Repeat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#333333;endArrow=none;dashed=1;exitX=0.50000;exitY=0.00000;exitDx=0;exitDy=0;entryX=0.50000;entryY=1.00000;entryDx=0;entryDy=0;">
           <mxGeometry relative="1" as="geometry" />
