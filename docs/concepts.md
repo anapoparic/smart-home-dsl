@@ -23,19 +23,36 @@ Rečnik pokriva sve pojmove jezika: klase metamodela, veze, svojstva i pojmove k
 | SetValue | klasa (nasleđuje Action) | Postavlja brojčani aktuator na zadatu vrednost, npr. `grejac = 22`. |
 | Wait | klasa (nasleđuje Action) | Čeka zadato vreme pre sledeće akcije, npr. `wait 2min`. |
 | Notify | klasa (nasleđuje Action) | Šalje poruku, npr. `notify "Grejem"`. |
-| Repeat | klasa (nasleđuje Action) | Ponavlja svoje akcije zadati broj puta. Na crtežu je okvir u koji se crtaju te akcije. |
+| Repeat | klasa (nasleđuje Action) | Ponavlja svoje akcije zadati broj puta. Piše se u tekstu akcija, npr. `repeat 3 (lamp = off, wait 1s, lamp = on)`. Unutar Repeat nije dozvoljen drugi Repeat. |
 | Mode | klasa | Režim, npr. Noc: grupa pravila koja važe samo dok je režim uključen. Može da ima vreme važenja, npr. 22:00-06:00. |
 
-Operatori `and`, `or` i `not` ne pišu se u tekstu uslova, već se crtaju kao rombovi.
+Uslov i akcije pravila pišu se kao tekst u poljima `condition` i `actions` oblika Rule. Parser (textX) pretvara tekst u objekte metamodela. Na primer, `temp > 25 and (motion == detected or not window == closed)` postaje stablo `AndCondition → (Comparison, OrCondition → (Comparison, NotCondition → Comparison))`.
+
+Operatori `and`, `or` i `not` pišu se u tekstu. Prioritet je `not` > `and` > `or`, a zagrade ga menjaju. Akcije se razdvajaju zarezom, npr. `lamp = on, wait 2min, lamp = off`.
 
 ## Tipovi podataka
 
 | Pojam | Vrsta | Značenje |
 | --- | --- | --- |
-| Operator | nabrajanje | Znak poređenja: `>`, `<`, `>=`, `<=`, `==`, `!=`. |
-| TimeKind | nabrajanje | Vrsta vremenskog uslova: `after`, `before`, `between`. |
+| Operator | nabrajanje | Znak poređenja: `GT` (`>`), `LT` (`<`), `GE` (`>=`), `LE` (`<=`), `EQ` (`==`), `NE` (`!=`). U tekstu uslova piše se znak. |
+| TimeKind | nabrajanje | Vrsta vremenskog uslova: `AFTER`, `BEFORE`, `BETWEEN`. U tekstu uslova piše se `after`, `before`, `between`. |
 | Value | tip podatka | Broj (`25`, `-3.5`) ili reč bez navodnika (`detected`). |
 | Time | tip podatka | Doba dana u 24-časovnom formatu `HH:MM`, od `00:00` do `23:59`. |
+
+## Imena i tipovi u kodu
+
+Na dijagramu i u poljima draw.io oblika atributi su u camelCase (`minValue`), a u `metamodel/concepts.py` u snake_case (`min_value`). Loader prevodi imena.
+
+| Na dijagramu | U `concepts.py` |
+| --- | --- |
+| `String` | `str` |
+| `Real` | `float` |
+| `Integer` | `int` |
+| `Time` | `datetime.time` |
+| `Value` | `float \| str` |
+| `[0..1]` | `X \| None = None` |
+| `[0..*]` | `list[X]` (podrazumevano prazna lista) |
+| `«enumeration»` | Python `Enum` |
 
 ## Veze
 
@@ -59,7 +76,7 @@ Kompozicija znači da roditelj poseduje dete, a referenca da objekat samo pokazu
 
 | Pojam | Pripada | Značenje |
 | --- | --- | --- |
-| Ime (name) | Home, Room, Device, Rule, Mode | Ime objekta. Imena uređaja, prostorija, pravila i režima su jedinstvena u kući. |
+| Ime (name) | Home, Room, Device, Rule, Mode | Ime objekta. Imena uređaja, prostorija, pravila i režima su jedinstvena u kući. Ime sme da sadrži samo slova, cifre i `_` i ne počinje cifrom (`HladiNoć` da, `Hladi-Noć` i `2Svetlo` ne). |
 | Opseg (minValue, maxValue) | Sensor, Actuator | Najmanja i najveća vrednost. Kod brojčanog aktuatora obe su obavezne, a kod senzora opcione. Ako su zadate obe, važi minValue < maxValue. |
 | Jedinica (unit) | Sensor, Actuator | Jedinica brojčane vrednosti, npr. °C ili %. Opciona je. |
 | Dozvoljene vrednosti (values) | Sensor | Reči koje tekstualni senzor može da javi, npr. `clear` i `detected`. Senzor koji ih ima nema opseg. |
