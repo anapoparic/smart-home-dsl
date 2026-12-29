@@ -34,10 +34,12 @@ def all_objects(home: Home):
 
 
 def test_references_point_inside_home():
+    """Svaka referenca pokazuje na isti objekat iz kuće, a ne na kopiju (== to ne vidi)."""
     assert_references_inside(home)
 
 
 def test_every_metamodel_class_is_used():
+    """Kuća sadrži bar jedan objekat svake klase, da bi generator i runtime imali primer svega."""
     used = {type(o) for o in all_objects(home)}
     expected = {
         Home, Room, Sensor, Actuator, Rule, Mode,
@@ -48,6 +50,7 @@ def test_every_metamodel_class_is_used():
 
 
 def test_build_home_creates_new_objects():
+    """Svaki poziv build_home() daje novu kuću, pa izmena u jednom testu ne kvari druge."""
     a, b = build_home(), build_home()
     assert a == b                 # isti sadržaj
     assert a is not b             # ali različiti objekti
@@ -56,6 +59,7 @@ def test_build_home_creates_new_objects():
 
 
 def test_names_are_unique_identifiers():
+    """Imena su jedinstvena i ispravna Python imena, da bi primer prošao validator."""
     for group in (home.rooms, home.devices, home.rules, home.modes):
         names = [x.name for x in group]
         assert len(names) == len(set(names)), f"Duplikat u {names}"
@@ -63,6 +67,7 @@ def test_names_are_unique_identifiers():
 
 
 def test_heating_rule():
+    """Stablo najsloženijeg uslova (and, not, for) odgovara tekstu u komentaru pravila."""
     # condition: temp < 18 for 10min and not window == open
     rule = home.find_rule("Heating")
     temp = home.find_device("temp")
@@ -79,6 +84,7 @@ def test_heating_rule():
 
 
 def test_hall_light_action_order():
+    """Akcije su zapisane tačnim redosledom, jer je redosled akcija bitan."""
     # actions: lamp = on, wait 2min, lamp = off
     rule = home.find_rule("HallLight")
     lamp = home.find_device("lamp")
@@ -90,6 +96,7 @@ def test_hall_light_action_order():
 
 
 def test_modes():
+    """Režim sa vremenom važenja i režim bez njega (ručni) imaju prava pravila i vremena."""
     night, vacation = home.modes
     assert night.includes == [home.find_rule("HallLight")]
     assert (night.start_time, night.end_time) == (dt.time(22, 0), dt.time(6, 0))

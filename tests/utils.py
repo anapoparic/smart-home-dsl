@@ -7,24 +7,6 @@ def _is_in(obj, items) -> bool:
     return any(obj is x for x in items)
 
 
-def _sensors_in(condition: Condition):
-    if isinstance(condition, Comparison):
-        yield condition.sensor
-    elif isinstance(condition, (AndCondition, OrCondition)):
-        for part in condition.parts:
-            yield from _sensors_in(part)
-    elif isinstance(condition, NotCondition):
-        yield from _sensors_in(condition.operand)
-
-
-def _actuators_in(actions: list[Action]):
-    for action in actions:
-        if isinstance(action, (SetState, SetValue)):
-            yield action.actuator
-        elif isinstance(action, Repeat):
-            yield from _actuators_in(action.actions)
-
-
 def assert_references_inside(home: Home) -> None:
     """Proverava da svaka referenca pokazuje na objekat IZ OVE kuće.
 
@@ -43,10 +25,10 @@ def assert_references_inside(home: Home) -> None:
         for actuator in rule.controls:
             assert _is_in(actuator, home.devices), \
                 f"Pravilo {rule.name}: controls {actuator.name} nije iz kuće"
-        for sensor in _sensors_in(rule.condition):
+        for sensor in sensors_in(rule.condition):
             assert _is_in(sensor, home.devices), \
                 f"Pravilo {rule.name}: senzor {sensor.name} u uslovu nije iz kuće"
-        for actuator in _actuators_in(rule.actions):
+        for actuator in actuators_in(rule.actions):
             assert _is_in(actuator, home.devices), \
                 f"Pravilo {rule.name}: aktuator {actuator.name} u akcijama nije iz kuće"
 
