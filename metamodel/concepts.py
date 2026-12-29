@@ -49,7 +49,7 @@ class Room:
 class Device:
     """{abstract}"""
     name: str
-    room: Room                                   # referenca, tačno 1
+    room: Room
 
     def __post_init__(self) -> None:
         _forbid_direct_instance(self, Device)
@@ -202,7 +202,7 @@ def sensors_in(condition: Condition) -> list[Sensor]:
         return [s for part in condition.parts for s in sensors_in(part)]
     if isinstance(condition, NotCondition):
         return sensors_in(condition.operand)
-    return []                                   # TimeCondition
+    return []
 
 
 def actuators_in(actions: list[Action]) -> list[Actuator]:
