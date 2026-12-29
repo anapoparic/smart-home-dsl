@@ -193,3 +193,24 @@ class Home:
     def find_rule(self, name: str) -> Rule | None:
         """Vraća prvo pravilo sa datim imenom, ili None ako ga nema."""
         return next((r for r in self.rules if r.name == name), None)
+
+def sensors_in(condition: Condition) -> list[Sensor]:
+    """Svi senzori koje uslov koristi, uključujući ugnježdene."""
+    if isinstance(condition, Comparison):
+        return [condition.sensor]
+    if isinstance(condition, (AndCondition, OrCondition)):
+        return [s for part in condition.parts for s in sensors_in(part)]
+    if isinstance(condition, NotCondition):
+        return sensors_in(condition.operand)
+    return []                                   # TimeCondition
+
+
+def actuators_in(actions: list[Action]) -> list[Actuator]:
+    """Svi aktuatori koje akcije koriste, uključujući one unutar Repeat."""
+    result = []
+    for action in actions:
+        if isinstance(action, (SetState, SetValue)):
+            result.append(action.actuator)
+        elif isinstance(action, Repeat):
+            result.extend(actuators_in(action.actions))
+    return result
