@@ -10,7 +10,7 @@ Rečnik pokriva sve pojmove jezika: klase metamodela, veze, svojstva i pojmove k
 | Room | klasa | Prostorija u kući, npr. Dnevna ili Hodnik. Na crtežu je okvir u koji se crtaju uređaji. |
 | Device | apstraktna klasa | Uređaj u kući. Ima jedinstveno ime i nalazi se u tačno jednoj prostoriji. |
 | Sensor | klasa (nasleđuje Device) | Uređaj koji meri jednu veličinu. Tekstualni senzor ima listu dozvoljenih reči, a brojčani opseg i jedinicu, koji su opcioni. Primeri: `motion`, `temp`. |
-| Actuator | klasa (nasleđuje Device) | Uređaj kojim kuća upravlja. Ima ili listu stanja, npr. `off`/`on`, ili opseg brojeva, npr. 5..30 °C. Primeri: `fan`, `lamp`, `grejac`. |
+| Actuator | klasa (nasleđuje Device) | Uređaj kojim kuća upravlja. Ima ili listu stanja, npr. `off`/`on`, ili opseg brojeva, npr. 5..30 °C. Primeri: `fan`, `lamp`, `heater`. |
 | Rule | klasa | Pravilo „kada važi uslov, izvrši akcije“. Ima ime, tačno jedan uslov i bar jednu akciju. |
 | Condition | apstraktna klasa | Uslov, koji je u trenutku provere tačan ili netačan. Pripada tačno jednom vlasniku: pravilu ili složenom uslovu (AndCondition, OrCondition, NotCondition). |
 | Comparison | klasa (nasleđuje Condition) | Poredi trenutnu vrednost senzora sa zadatom vrednošću, npr. `temp > 25`. Može da traži i da poređenje važi neko vreme, npr. `temp > 25 for 10min`. |
@@ -20,7 +20,7 @@ Rečnik pokriva sve pojmove jezika: klase metamodela, veze, svojstva i pojmove k
 | NotCondition | klasa (nasleđuje Condition) | Tačan je kada je njegov jedini deo netačan. |
 | Action | apstraktna klasa | Korak koji se izvršava kad se pravilo okine. Pripada tačno jednom vlasniku: pravilu ili akciji Repeat. |
 | SetState | klasa (nasleđuje Action) | Postavlja aktuator sa listom stanja u jedno od tih stanja, npr. `fan = on`. |
-| SetValue | klasa (nasleđuje Action) | Postavlja brojčani aktuator na zadatu vrednost, npr. `grejac = 22`. |
+| SetValue | klasa (nasleđuje Action) | Postavlja brojčani aktuator na zadatu vrednost, npr. `heater = 22`. |
 | Wait | klasa (nasleđuje Action) | Čeka zadato vreme pre sledeće akcije, npr. `wait 2min`. |
 | Notify | klasa (nasleđuje Action) | Šalje poruku, npr. `notify "Grejem"`. |
 | Repeat | klasa (nasleđuje Action) | Ponavlja svoje akcije zadati broj puta. Piše se u tekstu akcija, npr. `repeat 3 (lamp = off, wait 1s, lamp = on)`. Unutar Repeat nije dozvoljen drugi Repeat. |
